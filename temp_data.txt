@@ -1,0 +1,36 @@
+[
+  {
+    "filename": "WhatsApp Image 2026-09-24 at 11.54.30 AM (1).jpeg",
+    "name": "Dr. Sandesh Katiyar",
+    "qualification": "MBBS, MS.",
+    "specialty": "General Surgeon",
+    "opd_time": ""
+  },
+  {
+    "filename": "WhatsApp Image 2026-09-24 at 11.54.30 AM (2).jpeg",
+    "name": "Dr. Ritesh Gangwar",
+    "qualification": "MBBS, MD, DM",
+    "specialty": "Cardiologist",
+    "opd_time": ""
+  },
+  {
+    "filename": "WhatsApp Image 2026-09-24 at 11.54.30 AM.jpeg",
+    "name": "Dr. Nikhil Sahu",
+    "qualification": "",
+    "specialty": "Neurologist",
+    "opd_time": ""
+  },
+  {
+    "filename": "WhatsApp Image 2026-09-24 at 11.54.31 AM (1).jpeg",
+    "name": "Dr. Madhavi Gyani",
+    "qualification": "MBBS, MS",
+    "specialty": "Gynecologist",
+    "opd_time": ""
+  },
+  {
+    "filename": "WhatsApp Image 2026-09-24 at 11.54.31 AM (2).jpeg",
+    "name": "Dr. Saurabh Singh",
+    "qualification": "MBBS, MS, MCH",
+    "specialty": "Plastic Surgeon",
+    "opd_time": ""
+  },
