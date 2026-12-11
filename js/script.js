@@ -13,15 +13,31 @@ document.addEventListener("DOMContentLoaded", () => {
       e.preventDefault();
       const data = new FormData(form);
       const name = data.get("name") || "";
+      const userPhone = data.get("phone") || "";
       const department = data.get("department") || "";
       const date = data.get("date") || "";
+      const message = data.get("message") || "";
       const phone = "7985299207";
-      const msg = `Hello Neelam Saroj Hospital, I want to book an appointment.%0AName: ${name}%0ADepartment: ${department}%0APreferred Date: ${date}`;
-      if(phone.includes("REPLACE")){
-        alert("Appointment form is working. Please add the hospital WhatsApp number in js/script.js before going live.");
+      const msg = `Hello Neelam Saroj Hospital, I want to book an appointment.%0AName: ${encodeURIComponent(name)}%0APhone: ${encodeURIComponent(userPhone)}%0ADepartment: ${encodeURIComponent(department)}%0APreferred Date: ${encodeURIComponent(date)}%0AMessage: ${encodeURIComponent(message)}`;
+      const waUrl = `https://wa.me/${phone}?text=${msg}`;
+
+      const qrModal = document.querySelector("#qrModal");
+      const waBtn = document.querySelector("#whatsappProceedBtn");
+      if(qrModal){
+        if(waBtn) waBtn.href = waUrl;
+        qrModal.style.display = "flex";
       }else{
-        window.open(`https://wa.me/${phone}?text=${msg}`,"_blank");
+        window.open(waUrl,"_blank");
       }
+    });
+  }
+
+  const qrModal = document.querySelector("#qrModal");
+  const closeQrModal = document.querySelector("#closeQrModal");
+  if(qrModal && closeQrModal){
+    closeQrModal.addEventListener("click", () => { qrModal.style.display = "none"; });
+    qrModal.addEventListener("click", (e) => {
+      if(e.target === qrModal) qrModal.style.display = "none";
     });
   }
 });
